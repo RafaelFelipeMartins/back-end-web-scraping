@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# Compilação TypeScript
+dist/
+build/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Lock file do npm (opcional, se quiser versionar)
+# package-lock.json
+
+# IDEs
+.vscode/
+.idea/
+
+# Ambiente local
+.env
